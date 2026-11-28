@@ -1,0 +1,42 @@
+name: Bot Giornaliero Centrale Soldoni
+
+on:
+  schedule:
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cerca-lead:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Esegui Bot Soldoni (0 EUR / mese)
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MAX_CALLS_PER_RUN: "10"
+          MAX_CALLS_PER_MONTH: "900"
+        run: python bot_lead.py
+
+      - name: Salva HTML aggiornato sul repository (e aggiorna GitHub Pages)
+        run: |
+          git config user.name "Bot Soldoni"
+          git config user.email "bot@soldoni.local"
+          git add index.html quota_state.json ultimo_blocco_lead.csv || true
+          git diff --cached --quiet || git commit -m "Aggiornamento giornaliero lead Sardegna"
+          git push
