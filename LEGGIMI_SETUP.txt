@@ -1,0 +1,16 @@
+CENTRALE DI CONTROLLO SOLDONI — KIT BOT AUTOMATICO A 0,00 €/MESE
+================================================================
+
+Contenuto del pacchetto:
+- index.html                      -> La tua Centrale 3D (257 schede pronte per GitHub Pages)
+- bot_lead.py                     -> Lo script Python blindato (Text Search Enterprise + check HTTP + Gemini Free)
+- citta_target.json               -> 58 ricerche pronte su tutta la Sardegna
+- quota_state.json                -> Contatore mensile di sicurezza (si ferma da solo a 900/1000)
+- requirements.txt                -> Dipendenza Python (solo requests)
+- .github/workflows/daily_leads.yml -> Automazione giornaliera gratis alle 07:30
+
+Secrets da inserire su GitHub (Settings -> Secrets and variables -> Actions):
+1. GOOGLE_PLACES_API_KEY  (obbligatorio - da Google Cloud con quota bloccata a 25/giorno)
+2. GEMINI_API_KEY         (consigliato  - da Google AI Studio su progetto SENZA carta)
+3. TELEGRAM_BOT_TOKEN     (opzionale    - per ricevere il report mattutino su Telegram)
+4. TELEGRAM_CHAT_ID       (opzionale    - il tuo ID chat Telegram)

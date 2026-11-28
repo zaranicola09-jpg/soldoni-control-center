@@ -1,0 +1,292 @@
+[
+  {
+    "citta": "Selargius",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Selargius Sardegna"
+  },
+  {
+    "citta": "Selargius",
+    "nicchia": "Termoidraulica & Impianti",
+    "query": "idraulico termoidraulico Selargius Sardegna"
+  },
+  {
+    "citta": "Selargius",
+    "nicchia": "Autofficina / Meccanico",
+    "query": "autofficina meccanico Selargius Sardegna"
+  },
+  {
+    "citta": "Sestu",
+    "nicchia": "Estetica & Benessere",
+    "query": "centro estetico parrucchiere Sestu Sardegna"
+  },
+  {
+    "citta": "Sestu",
+    "nicchia": "Autofficina / Meccanico",
+    "query": "autofficina meccanico Sestu Sardegna"
+  },
+  {
+    "citta": "Assemini",
+    "nicchia": "Termoidraulica & Impianti",
+    "query": "idraulico climatizzazione Assemini Sardegna"
+  },
+  {
+    "citta": "Assemini",
+    "nicchia": "Estetica & Benessere",
+    "query": "centro estetico barber shop Assemini Sardegna"
+  },
+  {
+    "citta": "Monserrato",
+    "nicchia": "Sanità / Fisioterapia",
+    "query": "osteopata fisioterapista dentista Monserrato Sardegna"
+  },
+  {
+    "citta": "Monserrato",
+    "nicchia": "Estetica & Barber",
+    "query": "centro estetico barber shop Monserrato Sardegna"
+  },
+  {
+    "citta": "Capoterra",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Capoterra Sardegna"
+  },
+  {
+    "citta": "Capoterra",
+    "nicchia": "Termoidraulica & Edilizia",
+    "query": "idraulico impresa edile Capoterra Sardegna"
+  },
+  {
+    "citta": "Pula",
+    "nicchia": "Ristorazione / Mare",
+    "query": "ristorante trattoria pizzeria Pula Sardegna"
+  },
+  {
+    "citta": "Pula",
+    "nicchia": "Estetica & Parrucchiere",
+    "query": "parrucchiere centro estetico Pula Sardegna"
+  },
+  {
+    "citta": "Chia",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Chia Domus de Maria Sardegna"
+  },
+  {
+    "citta": "Muravera",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Costa Rei Muravera Sardegna"
+  },
+  {
+    "citta": "Muravera",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Costa Rei Muravera Sardegna"
+  },
+  {
+    "citta": "Santa Teresa Gallura",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Santa Teresa Gallura"
+  },
+  {
+    "citta": "Santa Teresa Gallura",
+    "nicchia": "Estetica & Parrucchiere",
+    "query": "parrucchiere centro estetico Santa Teresa Gallura"
+  },
+  {
+    "citta": "Palau",
+    "nicchia": "Ristorazione / Mare",
+    "query": "ristorante trattoria Palau Sardegna"
+  },
+  {
+    "citta": "Palau",
+    "nicchia": "Estetica & Barber",
+    "query": "parrucchiere barber shop estetica Palau Sardegna"
+  },
+  {
+    "citta": "Budoni",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Budoni Sardegna"
+  },
+  {
+    "citta": "Budoni",
+    "nicchia": "Estetica & Servizi",
+    "query": "parrucchiere centro estetico autofficina Budoni Sardegna"
+  },
+  {
+    "citta": "San Teodoro",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere San Teodoro Sardegna"
+  },
+  {
+    "citta": "Siniscola",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Siniscola La Caletta Sardegna"
+  },
+  {
+    "citta": "Siniscola",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Siniscola La Caletta Sardegna"
+  },
+  {
+    "citta": "Orosei",
+    "nicchia": "Estetica & Parrucchiere",
+    "query": "parrucchiere centro estetico Orosei Sardegna"
+  },
+  {
+    "citta": "Dorgali",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Cala Gonone Dorgali Sardegna"
+  },
+  {
+    "citta": "Dorgali",
+    "nicchia": "Ristorazione / Tipico",
+    "query": "ristorante trattoria Cala Gonone Dorgali Sardegna"
+  },
+  {
+    "citta": "Castelsardo",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Castelsardo Sardegna"
+  },
+  {
+    "citta": "Stintino",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Stintino Sardegna"
+  },
+  {
+    "citta": "Stintino",
+    "nicchia": "Ristorazione / Mare",
+    "query": "ristorante pizzeria Stintino Sardegna"
+  },
+  {
+    "citta": "Sorso",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Sorso Sardegna"
+  },
+  {
+    "citta": "Carloforte",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Carloforte Sardegna"
+  },
+  {
+    "citta": "Carloforte",
+    "nicchia": "Ristorazione / Mare",
+    "query": "ristorante pizzeria Carloforte Sardegna"
+  },
+  {
+    "citta": "Sant'Antioco",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Sant'Antioco Sardegna"
+  },
+  {
+    "citta": "Iglesias",
+    "nicchia": "Estetica & Barber",
+    "query": "centro estetico barber shop parrucchiere Iglesias Sardegna"
+  },
+  {
+    "citta": "Iglesias",
+    "nicchia": "Autofficina / Meccanico",
+    "query": "autofficina meccanico Iglesias Sardegna"
+  },
+  {
+    "citta": "Carbonia",
+    "nicchia": "Estetica & Barber",
+    "query": "centro estetico barber shop parrucchiere Carbonia Sardegna"
+  },
+  {
+    "citta": "Carbonia",
+    "nicchia": "Sanità / Osteopatia",
+    "query": "dentista osteopata fisioterapista Carbonia Sardegna"
+  },
+  {
+    "citta": "Cabras",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Cabras Sardegna"
+  },
+  {
+    "citta": "Cabras",
+    "nicchia": "Ristorazione / Mare",
+    "query": "ristorante trattoria pizzeria Cabras Sardegna"
+  },
+  {
+    "citta": "Macomer",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Macomer Sardegna"
+  },
+  {
+    "citta": "Macomer",
+    "nicchia": "Autofficina / Impianti",
+    "query": "autofficina idraulico Macomer Sardegna"
+  },
+  {
+    "citta": "Ozieri",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Ozieri Sardegna"
+  },
+  {
+    "citta": "Ozieri",
+    "nicchia": "Estetica & Barber",
+    "query": "parrucchiere centro estetico Ozieri Sardegna"
+  },
+  {
+    "citta": "San Gavino Monreale",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria San Gavino Monreale Sardegna"
+  },
+  {
+    "citta": "Sinnai",
+    "nicchia": "Ristorazione / Pizzeria",
+    "query": "ristorante pizzeria Sinnai Sardegna"
+  },
+  {
+    "citta": "Decimomannu",
+    "nicchia": "Autofficina / Impianti",
+    "query": "autofficina idraulico centro estetico Decimomannu Sardegna"
+  },
+  {
+    "citta": "Lanusei",
+    "nicchia": "Ristorazione / B&B",
+    "query": "ristorante pizzeria bed and breakfast Lanusei Sardegna"
+  },
+  {
+    "citta": "Teulada",
+    "nicchia": "Hospitality / Ristorazione",
+    "query": "ristorante bed and breakfast Teulada Sardegna"
+  },
+  {
+    "citta": "Cagliari",
+    "nicchia": "Edilizia & Ristrutturazioni",
+    "query": "impresa edile ristrutturazioni Cagliari"
+  },
+  {
+    "citta": "Cagliari",
+    "nicchia": "Dentista / Sanità",
+    "query": "studio dentistico Cagliari"
+  },
+  {
+    "citta": "Sassari",
+    "nicchia": "Edilizia & Ristrutturazioni",
+    "query": "impresa edile ristrutturazioni Sassari"
+  },
+  {
+    "citta": "Sassari",
+    "nicchia": "Dentista / Sanità",
+    "query": "studio dentistico Sassari"
+  },
+  {
+    "citta": "Olbia",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Olbia"
+  },
+  {
+    "citta": "Olbia",
+    "nicchia": "Termoidraulica & Impianti",
+    "query": "idraulico climatizzazione Olbia"
+  },
+  {
+    "citta": "Alghero",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Alghero"
+  },
+  {
+    "citta": "Oristano",
+    "nicchia": "Hospitality / B&B",
+    "query": "bed and breakfast affittacamere Oristano"
+  }
+]
